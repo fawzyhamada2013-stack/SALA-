@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صلي على نبيك</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="step-welcome" class="app-container">
+        <div class="app-header">
+            <div class="glow-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h2>مرحباً بك في تطبيق صلي على نبيك</h2>
+            <p class="subtitle">أنار الله قلبك بذكر الصلاة عليه</p>
+        </div>
+        <div class="advice-card">
+            <p><strong>نصيحة الصلاة على النبي ﷺ:</strong></p>
+            <p class="advice-text">إن الصلاة على النبي ﷺ هي مفتاح تفريج الهموم، وقضاء الحوائج، وغفران الذنوب. كلما لهج لسانك بالصلاة عليه، كُفيت همك ونلت صلاةً من الله وعشراً من الرحمات، فاجعلها وردك الدائم اليومي لتبدأ يومك ببركة تلازمك.</p>
+        </div>
+        <button id="btn-complete-advice" class="btn btn-primary">اكتملت قراءة النصيحة</button>
+    </div>
+
+    <div id="step-main" class="app-container hidden">
+        
+        <section class="section-block">
+            <div class="block-title"><i class="fa-solid fa-bell"></i> مذكر الصلاة على النبي الدوري</div>
+            <div class="control-box">
+                <label for="time-input">اختر المدة الزمنية للتذكير:</label>
+                <select id="time-input">
+                    <option value="5">5 دقائق</option>
+                    <option value="10" selected>10 دقائق</option>
+                    <option value="30">30 دقيقة</option>
+                    <option value="60">ساعة واحدة</option>
+                    <option value="120">ساعتين</option>
+                    <option value="180">3 ساعات</option>
+                    <option value="300">5 ساعات</option>
+                    <option value="600">10 ساعات</option>
+                </select>
+                <div class="button-group">
+                    <button id="start-btn" class="btn btn-start"><i class="fa-solid fa-play"></i> تشغيل التذكير</button>
+                    <button id="stop-btn" class="btn btn-stop disabled" disabled><i class="fa-solid fa-stop"></i> إيقاف</button>
+                </div>
+                <div id="timer-status" class="timer-status hidden">
+                    <div class="timer-display" id="timer-display">00:10:00</div>
+                    <p class="timer-note">المذكر يعمل الآن.. سيتم التنبيه وإعادة العداد تلقائياً فور الانتهاء.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="block-title"><i class="fa-solid fa-circle-notch"></i> السبحة الرقمية الإلكترونية</div>
+            <div class="tasbeeh-box">
+                <div class="counter-display" id="counter-display">0</div>
+                <div class="tasbeeh-buttons">
+                    <button id="btn-count" class="btn btn-count">اضغط للتسبيح</button>
+                    <button id="btn-reset" class="btn btn-reset"><i class="fa-solid fa-arrow-rotate-left"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="block-title" id="azkar-title"><i class="fa-solid fa-book-open"></i> أذكار الصباح الحقيقية</div>
+            <div class="azkar-box">
+                <div id="azkar-content">
+                    </div>
+                <button id="btn-toggle-azkar" class="btn btn-toggle">اضغط لتظهر أذكار المساء</button>
+            </div>
+        </section>
+
+    </div>
+
+    <audio id="reminder-sound" src="" preload="auto"></audio>
+
+    <script src="app.js"></script>
+</body>
+</html>
